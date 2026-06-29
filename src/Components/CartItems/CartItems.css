@@ -1,0 +1,114 @@
+.cartitems {
+    /* మార్జిన్ ని 100px నుండి 40px కి తగ్గించాం, దీనివల్ల పై స్పేస్ తగ్గుతుంది */
+    margin: 40px 140px; 
+     margin-bottom: 80px; 
+}
+
+.cartitems hr {
+    height: 2px;
+    background: #e2e2e2;
+    border: 0;
+}
+
+.cartitems-format-main {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    gap: 30px;
+    /* ప్యాడింగ్ ని 20px నుండి 10px కి తగ్గించాం, దీనివల్ల రోస్ మధ్య గ్యాప్ తగ్గుతుంది */
+    padding: 10px 0px; 
+    color: #454545;
+    font-size: 16px; /* ఫాంట్ సైజ్ కొద్దిగా తగ్గించాం */
+    font-weight: 600;
+}
+
+.cartitems-format {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* ప్రొడక్ట్ ఇమేజ్ సైజ్ 62px నుండి 45px కి తగ్గించాం */
+.carticon-product-icon {
+    height: 45px;
+    object-fit: contain;
+}
+
+/* రిమూవ్ ఐకాన్ సైజ్ */
+.cartitems-remove-icon {
+    width: 12px;
+    cursor: pointer;
+    margin: 0 auto;
+}
+
+/* క్వాంటిటీ బాక్స్ సైజ్ కూడా తగ్గించాం */
+.cartitems-quantity {
+    width: 50px;
+    height: 38px;
+    border: 2px solid #ebebeb;
+    background: #fff;
+}
+
+/* ఫుటర్ కార్ట్ లిస్ట్ కింద ఎక్కువ గ్యాప్ లేకుండా దగ్గరగా రావడానికి */
+.cartitems-footer-container {
+    margin-top: 40px; 
+    width: 100%;
+}
+.cartitems-down{
+    display: flex;
+    margin: 100px 0px;
+}
+.cartitems-total{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 40px;
+}
+.cartitems-total-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+
+}
+.cartitems-total button{
+    width: 262px;
+    height: 58px;
+    outline: none;
+    border: none;
+    background: #ff5a5a;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.cartitems-promocode{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+}
+.cartitems-promocode p{
+    color: #555;
+}
+.cartitems-promobox{
+    width: 504px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 58px;
+    background: #eaeaea;
+}
+.cartitems-promobox input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 330px;
+    height: 50px;
+}
+.cartitems-promobox button{
+    width: 150px;
+    height: 58px;
+    font-size: 16px;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
